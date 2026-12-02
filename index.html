@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VALARNILAM — discover thoughtfully selected plots, homes and land opportunities.">
+<title>VALARNILAM | Find a Place to Grow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home" aria-label="VALARNILAM home"><span class="brand-mark">V</span><span>VALARNILAM<small>LAND • HOMES • FUTURE</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#properties">Properties</a><a href="#about">About</a><a href="#why">Why us</a><a href="#contact" class="nav-cta">Contact us</a><button class="lang-toggle" id="langToggle" type="button">தமிழ்</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow light">A BETTER PLACE TO BEGIN</p>
+    <h1>Find a place<br>to <em>grow.</em></h1>
+    <p class="hero-copy">Thoughtfully selected land and homes for the life you're building.</p>
+    <div class="hero-actions"><a class="button gold" href="#properties">Explore properties <span>↗</span></a><a class="text-link light-link" href="#contact">Talk to our team <span>→</span></a></div>
+  </div>
+  <div class="hero-note"><span class="line"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+</section>
+
+<section class="intro section">
+  <div><p class="eyebrow">WELCOME TO VALARNILAM</p><h2>More than land.<br><em>A foundation for life.</em></h2></div>
+  <p class="intro-copy">Whether you're planning your dream home or making a thoughtful investment, finding the right property matters. We're here to make that journey clearer, simpler and more personal.</p>
+</section>
+
+<section class="properties section" id="properties">
+  <div class="section-heading"><div><p class="eyebrow">EXPLORE OPPORTUNITIES</p><h2>Featured properties</h2></div><p>Find the space that feels right<br>for your next move.</p></div>
+  <div class="filters" role="group" aria-label="Filter properties">
+    <button class="filter active" data-filter="all">All properties</button><button class="filter" data-filter="plot">Plots</button><button class="filter" data-filter="house">Houses</button><button class="filter" data-filter="land">Land</button>
+  </div>
+  <div class="property-grid" id="propertyGrid"></div>
+  <p class="demo-note">* Sample listings shown for layout preview. Replace these with your verified property details before publishing.</p>
+</section>
+
+<section class="statement" id="about">
+  <div class="statement-image" role="img" aria-label="Modern home surrounded by greenery"></div>
+  <div class="statement-content"><p class="eyebrow light">A MORE PERSONAL PROPERTY JOURNEY</p><h2>Good decisions<br>start with <em>clarity.</em></h2><p>Property choices should feel informed, not overwhelming. We focus on clear conversations, helpful guidance and options that match what matters to you.</p><a class="button outline-light" href="#contact">Let's talk <span>↗</span></a></div>
+</section>
+
+<section class="why section" id="why">
+  <div class="section-heading"><div><p class="eyebrow">THE VALARNILAM APPROACH</p><h2>Built around your needs</h2></div><p>A simpler way to take<br>your next step.</p></div>
+  <div class="benefits">
+    <article><span class="benefit-no">01</span><h3>Personal guidance</h3><p>Talk through your requirements and get support at every step.</p></article>
+    <article><span class="benefit-no">02</span><h3>Clear information</h3><p>Understand the location, details and next steps before you decide.</p></article>
+    <article><span class="benefit-no">03</span><h3>Choices that fit</h3><p>Explore options based on your plans, priorities and budget.</p></article>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="contact-copy"><p class="eyebrow">LET'S FIND YOUR PLACE</p><h2>Your next move<br>starts with a <em>hello.</em></h2><p>Tell us what you're looking for. Our team will get back to you.</p><div class="contact-detail"><span>PHONE / WHATSAPP</span><strong id="contactPhone">Add your number in config.js</strong></div><div class="contact-detail"><span>LOCATION</span><strong id="contactLocation">Add your business location</strong></div>
+  </div>
+  <form id="enquiryForm" class="enquiry-form">
+    <label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required>
+    <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Your mobile number" required>
+    <label for="interest">I'm interested in</label><select id="interest" name="interest"><option>Buying a plot</option><option>Buying a house</option><option>Land enquiry</option><option>General enquiry</option></select>
+    <label for="message">A little more about what you need</label><textarea id="message" name="message" rows="3" placeholder="Preferred area, budget or questions (optional)"></textarea>
+    <button class="button dark" type="submit">Send enquiry <span>↗</span></button>
+    <p class="form-note" id="formNote" aria-live="polite">Your enquiry will open in WhatsApp after you add your business number.</p>
+  </form>
+</section>
+</main>
+
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">V</span><span>VALARNILAM<small>LAND • HOMES • FUTURE</small></span></a><p>Find a place to grow.</p><span class="copyright">© <span id="year"></span> VALARNILAM. All rights reserved.</span></footer>
+<a class="whatsapp-float" id="whatsappFloat" href="#contact" aria-label="WhatsApp us">✆</a>
+<script src="config.js"></script><script src="script.js"></script><script src="language.js"></script>
+</body></html>
