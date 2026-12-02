@@ -65,7 +65,6 @@ function translate(){
  document.documentElement.lang=lang==="ta"?"ta":"en";
 }
 $("#langToggle").addEventListener("click",()=>{lang=lang==="en"?"ta":"en";translate()});
-const observer=new MutationObserver(()=>{ $$(".property-link").forEach(e=>e.textContent=translations[lang].cardEnquire); });
-const grid=$("#propertyGrid");if(grid)observer.observe(grid,{childList:true,subtree:true});
+
 translate();
 })();
